@@ -1,0 +1,11 @@
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\bin\Debug\net9.0\ClassLibraryPractr9.deps.json
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\bin\Debug\net9.0\ClassLibraryPractr9.dll
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\bin\Debug\net9.0\ClassLibraryPractr9.pdb
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\obj\Debug\net9.0\ClassLibraryPractr9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\obj\Debug\net9.0\ClassLibraryPractr9.AssemblyInfoInputs.cache
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\obj\Debug\net9.0\ClassLibraryPractr9.AssemblyInfo.cs
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\obj\Debug\net9.0\ClassLibraryPractr9.csproj.CoreCompileInputs.cache
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\obj\Debug\net9.0\ClassLibraryPractr9.dll
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\obj\Debug\net9.0\refint\ClassLibraryPractr9.dll
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\obj\Debug\net9.0\ClassLibraryPractr9.pdb
+C:\Users\ly4do\OneDrive\Desktop\0104\ClassLibraryPractr9\ClassLibraryPractr9\obj\Debug\net9.0\ref\ClassLibraryPractr9.dll
