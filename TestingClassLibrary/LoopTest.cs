@@ -10,9 +10,10 @@ namespace TestForClassLibrary
     public class LoopTesting
     {
         [Theory]
-        [InlineData(0, "")]             //Цикл не выполняется
-        [InlineData(2, "Курьер 2")]     //Курьер не подходит bestCourier == null courier.Rating == bestCourier.Rating courier.MaxWeightKg < bestCourier.MaxWeightKg
-        [InlineData(5, "Курьер 5")]     //courier.Rating > bestCourier.Rating else if при равном рейтинге и неподходящем сравнении грузоподъёмности 
+        [InlineData(0, "")] //цикл не выполняется
+        [InlineData(1, "")] //Будет проверен курьер (подходит или нет)
+        [InlineData(3, "Курьер 3")] //Проверено на первый подходящий курьер, равный рейтинг и меньшая грузоподъёмность
+        [InlineData(5, "Курьер 5")] //Проверка на что если рейтинг выше, а также невыполнение условий сравнения
         public void FindBestCourier_LoopTesting(int iterations, string expectedName)
         {
             var service = new LogisticsService();
@@ -25,7 +26,7 @@ namespace TestForClassLibrary
                 new("Курьер 3", 5, TransportType.Car, 4.0),
                 new("Курьер 4", 10, TransportType.Car, 4.0),
                 new("Курьер 5", 15, TransportType.Car, 4.5)
-             };
+        };
 
             var testCouriers = couriers.GetRange(0, iterations);
 

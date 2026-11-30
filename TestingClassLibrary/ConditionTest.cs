@@ -14,7 +14,8 @@ namespace TestForClassLibrary
         
         [Theory]
         //Первые два теста не относятся к конструкции switch case 
-        // Данные тесты проверяют что будет если в целом функция 
+        // Данные тесты проверяют что будет если в целом выполнение не дойдет до switch, 
+        //Также это единтвенный вариант проверить возможно ли получить false при поиске курьера на автомобиле
         [InlineData(TransportType.Car, OrderStatus.Delivered, 5, 10, 3, false, 5.0, false)]
         [InlineData(TransportType.Car, OrderStatus.New, 11, 10, 3, false, 5.0, false)]
 
