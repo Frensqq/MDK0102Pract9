@@ -28,7 +28,7 @@ namespace TestForClassLibrary
                 new("Курьер 5", 15, TransportType.Car, 4.5)
         };
 
-            var testCouriers = couriers.GetRange(0, iterations);
+            var testCouriers = couriers.GetRange(0, iterations); //определяет кол-во итераций тоесть сколько курьеров будет взято из листа для теста от 0-го до iterations
 
             var actual = service.FindBestCourier(order, testCouriers);
 
